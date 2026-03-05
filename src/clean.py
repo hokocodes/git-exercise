@@ -3,7 +3,7 @@ import logging
 logging.basicConfig(level=logging.INFO) # Set the minimum level to INFO
 logging.info("Starting data cleaning process...")
 
-df = pd.read_csv('data/sales_data.csv')
+df = pd.read_csv('data/saes_data.csv')
 logging.info(f"Initial data loaded: {df.shape[0]} rows and {df.shape[1]} columns")
 df['sales_amount'] = pd.to_numeric(df['sales_amount'], errors='coerce')
 
